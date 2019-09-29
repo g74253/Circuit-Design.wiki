@@ -1,16 +1,16 @@
-### ## Instituto Tecnológico de Costa Rica
+### Instituto Tecnológico de Costa Rica
 
-### ## Ingeniería en Computadores
+### Ingeniería en Computadores
 
-### ## Algoritmos y Estructuras de Datos 1
+### Algoritmos y Estructuras de Datos 1
 
-### ## Grupo 3
+### Grupo 3
 
-### ## Proyecto 1: Circuit Designer
+### Proyecto 1: Circuit Designer
 
-### ## Profesor: Antonio González Torres
+### Profesor: Antonio González Torres
 
-### ## Estudiante: Gretchell Ochoa Quintero 2016081584
+### Estudiante: Gretchell Ochoa Quintero 2016081584
 
 
 
