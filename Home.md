@@ -41,18 +41,18 @@
 
 
 
-## # I.Introducción:
+## I.Introducción:
 
 Esta documentación corresponde al primer proyecto del curso Algoritmos y Estructuras de Datos 1, impartido bajo al Área Académica de Ingeniería en Computadores del Instituto Tecnológico de Costa Rica. Este trabajo fue desarrollado bajo el lenguaje de programación de Java.
 El objetivo a alcanzar es poder diseñar e implementar una aplicación que permita la edición de diagramas lógicos, que utilice estructuras de datos lineales vistas en clase, como por ejemplo, las listas enlazadas. Así también como investigar acerca del paradigma de programación orientada a objetos y aplicar patrones de diseño.
 
 
-## # II.Breve descripción del problema: 
+## II.Breve descripción del problema: 
 
 Circuit designer es una aplicación para editar diagramas lógicos, este viene con siete componentes básicos: and, nand, or, nor, not, xor, xnor. Los usuarios pueden arrastrar estos componentes e ir conectando compuertas. El programa se encarga de ver si estos diseños pueden ser posibles, viendo los resultados del circuito deseado en una tabla de verdad.
 
 
-## # III.Planificacion y Administracion del Proyecto:
+## III.Planificacion y Administracion del Proyecto:
 
 # Historias de usuario:
 -Como usuario general puedo usar los siete componentes básicos que me ofrece la aplicación.
@@ -61,14 +61,14 @@ Circuit designer es una aplicación para editar diagramas lógicos, este viene c
 -Como usuario general puedo solicitar el resultado de la tabla de verdad del circuito que diseñe.
 
 
-# Distribución de historias de usuario por criticalidad y secuencia de uso:
+#  Distribución de historias de usuario por criticalidad y secuencia de uso:
 -Como usuario general puedo usar los siete componentes básicos que me ofrece la aplicación.
 -Como usuario general puedo arrastrar y conectar cualquiera de los componentes con el fin de diseñar un circuito lógico.
 -Como usuario general puedo solicitar el resultado de la tabla de verdad del circuito que diseñe.
 -Como usuario general puedo escribir las entradas y las salidas de cada componente que se va a usar.
 
 
-# ## Minimal System Span:
+# Minimal System Span:
 
 Los requerimientos que son escenciales de principio a fin son los siguientes:
 
